@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel &amp; RPG Game Fonts | Live Font Tester | Small Hours</title>
+  <link rel="stylesheet" href="tester.css">
+  <link rel="stylesheet" href="faces.css">
+  <script src="tester.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">SMALL HOURS · TYPE</p>
+    <h1>Try two pixel fonts</h1>
+    <p>Type your game title or dialogue, then compare two fonts at integer pixel sizes.</p>
+    <nav aria-label="Font pack links">
+      <a href="https://small-hours-assets.vercel.app/pixel-rpg-game-fonts">Online pack details</a>
+      <a href="https://yaotao3000.itch.io/resource-meter-icons">Project page on itch.io</a>
+    </nav>
+  </header>
+  <section class="console" aria-label="Font controls and preview">
+    <label for="wording">Your text</label>
+    <textarea id="wording" maxlength="240" rows="2" spellcheck="false">Welcome, traveler.
+♥ 72/100  ★ Level 09  €42</textarea>
+    <div class="controls">
+      <label>Font<select id="family"><option value="alder">Alder Pixel</option><option value="wayfarer">Wayfarer Bold</option></select></label>
+      <label>Size<select id="size"><option value="16">16 px · 1×</option><option value="32" selected>32 px · 2×</option><option value="48">48 px · 3×</option><option value="64">64 px · 4×</option></select></label>
+      <label>Line height<select id="line"><option value="compact">Compact</option><option value="normal" selected>Normal</option><option value="loose">Loose</option></select></label>
+      <label>Colors<select id="palette"><option value="night">Gold on forest</option><option value="paper">Ink on parchment</option><option value="ice">Mint on slate</option><option value="mono">White on charcoal</option></select></label>
+      <button type="button" id="reset">Reset sample</button>
+    </div>
+    <div id="sample" data-family="alder" data-size="32" data-line="normal" data-palette="night">Welcome, traveler.<br>♥ 72/100  ★ Level 09  €42</div>
+    <p id="font-status" role="status">Loading Alder Pixel…</p>
+    <p class="note">Font coverage includes printable ASCII, common precomposed Latin letters, currency and RPG symbols. Other characters use a system fallback.</p>
+  </section>
+</main>
+</body>
+</html>
