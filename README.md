@@ -16,6 +16,7 @@ Download the [latest release ZIP](https://github.com/yaotao3000/pixel-rpg-game-f
 
 | Part | Free starter | Complete pack on itch.io |
 | --- | --- | --- |
+| All four | [Free 4-in-1 RPG Starter Pack](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) | [Complete Pro Suite · 5,600+ files · $9.90 (save 40%)](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) |
 | UI | [One Dark Slate Gold theme](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | [Six-theme RPG UI Kit · $3.90](https://yaotao3000.itch.io/crafting-recipe-ui-icons) |
 | Icons | [40 vector RPG icons](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | [500 Vector RPG Icons · $4.90](https://yaotao3000.itch.io/inventory-filter-icons) |
 | SFX | [50 WAV and OGG cues](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) | [250 Cozy & RPG UI SFX · $3.90](https://yaotao3000.itch.io/rpg-status-effect-icons) |
