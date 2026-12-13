@@ -1,0 +1,13 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3]
+
+[ext_resource type="FontFile" path="res://fonts/alder-pixel.ttf" id="1"]
+
+[resource]
+font = ExtResource("1")
+font_size = 32
+font_color = Color(1,0.96,0.86,1)
+outline_color = Color(0.08,0.04,0.10,1)
+outline_size = 2
+shadow_size = 2
+shadow_color = Color(0.04,0.02,0.06,0.85)
+shadow_offset = Vector2(1,3)

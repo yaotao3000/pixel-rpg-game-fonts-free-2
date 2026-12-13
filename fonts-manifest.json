@@ -1,0 +1,218 @@
+{
+  "version": "2.0.0",
+  "edition": "free-starter",
+  "fonts": [
+    {
+      "id": 1,
+      "name": "Alder Pixel",
+      "slug": "alder-pixel",
+      "usage": "RPG dialogue",
+      "example": "Welcome, traveler.",
+      "recommendedPx": [
+        16,
+        32,
+        48
+      ],
+      "pixelGridPx": 16,
+      "capPixels": 10,
+      "lineHeightPx": 23,
+      "baselinePx": 18,
+      "casing": "mixed",
+      "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~¡¢£¥©«®°·»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎďĒēĔĕĖėĘęĚěĜĝĞğĠġĢģĤĥĨĩĪīĬĭĮįİĴĵĶķĹĺĻļĽľŁłŃńŅņŇňŌōŎŏŒœŔŕŖŗŘřŚśŜŝŞşŠšŢţŤťŨũŪūŬŭŮůŲųŴŵŶŷŸŹźŻżŽž–—‘’“”†•…€←↑→↓★♥♦⚔⛨✓",
+      "bitmap": [
+        {
+          "path": "fonts/alder-pixel/bitmap/1x/plain/alder-pixel-1x.fnt",
+          "size": 16,
+          "base": 18,
+          "lineHeight": 23,
+          "outlined": false
+        },
+        {
+          "path": "fonts/alder-pixel/bitmap/1x/outlined/alder-pixel-1x-outlined.fnt",
+          "size": 16,
+          "base": 19,
+          "lineHeight": 26,
+          "outlined": true
+        },
+        {
+          "path": "fonts/alder-pixel/bitmap/2x/plain/alder-pixel-2x.fnt",
+          "size": 32,
+          "base": 36,
+          "lineHeight": 46,
+          "outlined": false
+        },
+        {
+          "path": "fonts/alder-pixel/bitmap/2x/outlined/alder-pixel-2x-outlined.fnt",
+          "size": 32,
+          "base": 38,
+          "lineHeight": 52,
+          "outlined": true
+        }
+      ],
+      "files": [
+        "fonts/alder-pixel/alder-pixel.ttf",
+        "fonts/alder-pixel/alder-pixel.woff2",
+        "fonts/alder-pixel/alder-pixel.woff"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Wayfarer Bold",
+      "slug": "wayfarer-bold",
+      "usage": "Title & menu",
+      "example": "CONTINUE GAME",
+      "recommendedPx": [
+        16,
+        32,
+        48
+      ],
+      "pixelGridPx": 16,
+      "capPixels": 12,
+      "lineHeightPx": 23,
+      "baselinePx": 18,
+      "casing": "mixed",
+      "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~¡¢£¥©«®°·»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎďĒēĔĕĖėĘęĚěĜĝĞğĠġĢģĤĥĨĩĪīĬĭĮįİĴĵĶķĹĺĻļĽľŁłŃńŅņŇňŌōŎŏŒœŔŕŖŗŘřŚśŜŝŞşŠšŢţŤťŨũŪūŬŭŮůŲųŴŵŶŷŸŹźŻżŽž–—‘’“”†•…€←↑→↓★♥♦⚔⛨✓",
+      "bitmap": [
+        {
+          "path": "fonts/wayfarer-bold/bitmap/1x/plain/wayfarer-bold-1x.fnt",
+          "size": 16,
+          "base": 18,
+          "lineHeight": 23,
+          "outlined": false
+        },
+        {
+          "path": "fonts/wayfarer-bold/bitmap/1x/outlined/wayfarer-bold-1x-outlined.fnt",
+          "size": 16,
+          "base": 19,
+          "lineHeight": 26,
+          "outlined": true
+        },
+        {
+          "path": "fonts/wayfarer-bold/bitmap/2x/plain/wayfarer-bold-2x.fnt",
+          "size": 32,
+          "base": 36,
+          "lineHeight": 46,
+          "outlined": false
+        },
+        {
+          "path": "fonts/wayfarer-bold/bitmap/2x/outlined/wayfarer-bold-2x-outlined.fnt",
+          "size": 32,
+          "base": 38,
+          "lineHeight": 52,
+          "outlined": true
+        }
+      ],
+      "files": [
+        "fonts/wayfarer-bold/wayfarer-bold.ttf",
+        "fonts/wayfarer-bold/wayfarer-bold.woff2",
+        "fonts/wayfarer-bold/wayfarer-bold.woff"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Crownfall Display",
+      "slug": "crownfall-display",
+      "usage": "Menus and chapter titles",
+      "example": "Elderglen",
+      "recommendedPx": [
+        64,
+        128,
+        192
+      ],
+      "pixelGridPx": null,
+      "capPixels": null,
+      "lineHeightPx": 82,
+      "baselinePx": 60,
+      "casing": "small caps",
+      "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~·×",
+      "bitmap": [
+        {
+          "path": "fonts/crownfall-display/bitmap/1x/plain/crownfall-display-1x.fnt",
+          "size": 64,
+          "base": 60,
+          "lineHeight": 82,
+          "outlined": false
+        },
+        {
+          "path": "fonts/crownfall-display/bitmap/1x/outlined/crownfall-display-1x-outlined.fnt",
+          "size": 64,
+          "base": 62,
+          "lineHeight": 87,
+          "outlined": true
+        },
+        {
+          "path": "fonts/crownfall-display/bitmap/2x/plain/crownfall-display-2x.fnt",
+          "size": 128,
+          "base": 120,
+          "lineHeight": 164,
+          "outlined": false
+        },
+        {
+          "path": "fonts/crownfall-display/bitmap/2x/outlined/crownfall-display-2x-outlined.fnt",
+          "size": 128,
+          "base": 124,
+          "lineHeight": 174,
+          "outlined": true
+        }
+      ],
+      "files": [
+        "fonts/crownfall-display/crownfall-display.ttf",
+        "fonts/crownfall-display/crownfall-display.woff2",
+        "fonts/crownfall-display/crownfall-display.woff"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Critstrike Numbers",
+      "slug": "critstrike-numbers",
+      "usage": "Damage and levels",
+      "example": "-428 CRIT!",
+      "recommendedPx": [
+        64,
+        128,
+        192
+      ],
+      "pixelGridPx": null,
+      "capPixels": null,
+      "lineHeightPx": 82,
+      "baselinePx": 60,
+      "casing": "small caps",
+      "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~·×",
+      "bitmap": [
+        {
+          "path": "fonts/critstrike-numbers/bitmap/1x/plain/critstrike-numbers-1x.fnt",
+          "size": 64,
+          "base": 60,
+          "lineHeight": 82,
+          "outlined": false
+        },
+        {
+          "path": "fonts/critstrike-numbers/bitmap/1x/outlined/critstrike-numbers-1x-outlined.fnt",
+          "size": 64,
+          "base": 62,
+          "lineHeight": 87,
+          "outlined": true
+        },
+        {
+          "path": "fonts/critstrike-numbers/bitmap/2x/plain/critstrike-numbers-2x.fnt",
+          "size": 128,
+          "base": 120,
+          "lineHeight": 164,
+          "outlined": false
+        },
+        {
+          "path": "fonts/critstrike-numbers/bitmap/2x/outlined/critstrike-numbers-2x-outlined.fnt",
+          "size": 128,
+          "base": 124,
+          "lineHeight": 174,
+          "outlined": true
+        }
+      ],
+      "files": [
+        "fonts/critstrike-numbers/critstrike-numbers.ttf",
+        "fonts/critstrike-numbers/critstrike-numbers.woff2",
+        "fonts/critstrike-numbers/critstrike-numbers.woff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Alder Pixel",
+    "slug": "alder-pixel",
+    "base": 16,
+    "pixel": true,
+    "usage": "RPG dialogue",
+    "example": "Welcome, traveler.",
+    "casing": "mixed",
+    "look": 2
+  },
+  {
+    "name": "Wayfarer Bold",
+    "slug": "wayfarer-bold",
+    "base": 16,
+    "pixel": true,
+    "usage": "Title & menu",
+    "example": "CONTINUE GAME",
+    "casing": "mixed",
+    "look": 0
+  },
+  {
+    "name": "Crownfall Display",
+    "slug": "crownfall-display",
+    "base": 64,
+    "pixel": false,
+    "usage": "Menus and chapter titles",
+    "example": "Elderglen",
+    "casing": "small caps",
+    "look": 0
+  },
+  {
+    "name": "Critstrike Numbers",
+    "slug": "critstrike-numbers",
+    "base": 64,
+    "pixel": false,
+    "usage": "Damage and levels",
+    "example": "-428 CRIT!",
+    "casing": "small caps",
+    "look": 3
+  }
+]

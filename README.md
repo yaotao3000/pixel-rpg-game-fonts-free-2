@@ -1,25 +1,28 @@
-# Two free pixel fonts for games
+# Four free RPG fonts for games
 
-Alder Pixel is an 8×10-grid face for RPG dialogue. Wayfarer Bold is a 10×12-grid face for menus and buttons. Both include 298 code points, with printable ASCII, common Latin extensions, currency signs and RPG symbols.
+[Type a line in the browser](https://small-hours-assets.vercel.app/pixel-rpg-game-fonts) · [Download the MIT starter](https://github.com/yaotao3000/pixel-rpg-game-fonts-free-2/releases/tag/v2.0.0) · [Explore all 16 fonts on itch.io](https://yaotao3000.itch.io/resource-meter-icons)
 
-Download the [latest release ZIP](https://github.com/yaotao3000/pixel-rpg-game-fonts-free-2/releases/latest), extract it, and open `tester/index.html` to type offline. You can also use the [live font tester](https://small-hours-assets.vercel.app/assets/pixel-rpg-game-fonts/tester.html) in your browser.
+![Dialogue, menu, boss title and critical hit rendered with the four included fonts](specimen.png)
 
-| Included | Use it for |
-| --- | --- |
-| TTF and OTF | Install one outline format per family. Its native pixel grid is 16 px. |
-| WOFF2 | Self-host both faces in a browser game or UI prototype. |
-| PNG and BMFont FNT | Render at integer scales with nearest filtering. Each atlas has a shared baseline and line height. |
-
-[Import in Godot, Unity, GameMaker or Web](IMPORT.md). The MIT license covers the two font families and offline tester shipped in this repository.
-
-## Small Hours free starter suite
-
-| Part | Free starter | Complete pack on itch.io |
+| Family | First use | Try this |
 | --- | --- | --- |
-| All four | [Free 4-in-1 RPG Starter Pack](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) | [Complete Pro Suite · 5,600+ files · $9.90 (save 40%)](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) |
-| UI | [One Dark Slate Gold theme](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | [Six-theme RPG UI Kit · $3.90](https://yaotao3000.itch.io/crafting-recipe-ui-icons) |
-| Icons | [40 vector RPG icons](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | [500 Vector RPG Icons · $4.90](https://yaotao3000.itch.io/inventory-filter-icons) |
-| SFX | [50 WAV and OGG cues](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) | [250 Cozy & RPG UI SFX · $3.90](https://yaotao3000.itch.io/rpg-status-effect-icons) |
-| Fonts | Both faces in this repository | [Eight pixel fonts · $3.90](https://yaotao3000.itch.io/resource-meter-icons) |
+| [Alder Pixel](fonts/alder-pixel/) | Dialogue | Set two lines at 32 px and check line breaks. |
+| [Wayfarer Bold](fonts/wayfarer-bold/) | Buttons | Check the longest menu label at 32 px. |
+| [Crownfall Display](fonts/crownfall-display/) | Chapter headings | Try a short boss name at 64 px. Lowercase input uses small caps. |
+| [Critstrike Numbers](fonts/critstrike-numbers/) | Damage counters | Compare 111 and 888 over a bright background with the outlined atlas. |
 
-The fonts were compiled from original one-bit grids with a deterministic Python compiler. AI assisted the grid designs, compiler code and documentation.
+## Run the sample
+
+1. Extract the ZIP. Open [tester/index.html](tester/index.html) offline or import [godot/project.godot](godot/project.godot) in Godot 4.6 and press F5.
+2. Choose a family, type your own string and switch sizes. All four cover printable ASCII, × and ·. See the [manifest](fonts-manifest.json) for exact glyphs and metrics.
+3. Use TTF in your engine or WOFF2 and WOFF on the web. For bitmap text, copy a matching PNG and FNT from the same 1× or 2× folder. Each family has plain and outlined variants. Use nearest sampling at integer scale for pixel text.
+
+[Engine quickstart](QUICKSTART.txt) · [GameMaker and import notes](IMPORT.md) · [Free UI and icon starter](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack)
+
+## Version and license
+
+The repository keeps its original URL. Version 2.0 adds two families, 16 BMFont atlas pairs and a standalone Godot FontLab. For the earlier two-family layout and its OTF files, use [v1.0.0](https://github.com/yaotao3000/pixel-rpg-game-fonts-free-2/releases/tag/v1.0.0).
+
+Small Hours distributes these four families, their bitmap sheets, the tester and demo under the [MIT License](LICENSE). Keep the license with redistributions. The font metadata refers to the license supplied with the pack. In this repository and its v2.0.0 release that license is MIT. The separate [16-family collection](https://yaotao3000.itch.io/resource-meter-icons) has its own terms.
+
+Small Hours generated the type from original grids and outlines. AI assisted the designs, tooling, sample code and documentation.

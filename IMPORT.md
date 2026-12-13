@@ -1,6 +1,6 @@
-# Import the two pixel fonts
+# Import the four RPG fonts
 
-Pick one outline format for each family. Start at 16, 32, 48 or 64 px and use pixel-aligned positions. The PNG/FNT path gives hard-edged pixels at integer scales. Browser zoom and fractional viewport scaling can resample outlines.
+Use TTF for local installation. For Alder and Wayfarer, start at 16, 32, 48 or 64 px and use pixel-aligned positions. The PNG/FNT path gives hard-edged pixels at integer scales. Browser zoom and fractional viewport scaling can resample outlines.
 
 ## Godot 4.6
 
@@ -16,4 +16,4 @@ Install one outline font per family, create a Font asset and include the Unicode
 
 ## Web
 
-Add a CSS `@font-face` referencing the WOFF2. The offline tester works from `file://` by embedding just the two free WOFF2 files. Keep a fallback for other languages. On a Canvas bitmap renderer, set `imageSmoothingEnabled = false` and use integer draw coordinates and scale. The FNT uses the original glyph plus x/y offsets and x advance.
+Add a CSS `@font-face` referencing the WOFF2. The offline tester works from `file://` by embedding just the four free WOFF2 files. Keep a fallback for other languages. On a Canvas bitmap renderer, set `imageSmoothingEnabled = false` and use integer draw coordinates and scale. The FNT uses the original glyph plus x/y offsets and x advance.

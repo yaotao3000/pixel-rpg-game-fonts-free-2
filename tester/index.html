@@ -12,8 +12,8 @@
 <main>
   <header>
     <p class="eyebrow">SMALL HOURS · TYPE</p>
-    <h1>Try two pixel fonts</h1>
-    <p>Type your game title or dialogue, then compare two fonts at integer pixel sizes.</p>
+    <h1>Try four RPG fonts</h1>
+    <p>Type your game title or dialogue, then compare four fonts at game UI sizes.</p>
     <nav aria-label="Font pack links">
       <a href="https://small-hours-assets.vercel.app/pixel-rpg-game-fonts">Online pack details</a>
       <a href="https://yaotao3000.itch.io/resource-meter-icons">Project page on itch.io</a>
@@ -22,17 +22,17 @@
   <section class="console" aria-label="Font controls and preview">
     <label for="wording">Your text</label>
     <textarea id="wording" maxlength="240" rows="2" spellcheck="false">Welcome, traveler.
-♥ 72/100  ★ Level 09  €42</textarea>
+HP 72/100  ·  Level 09  ·  42 GP</textarea>
     <div class="controls">
-      <label>Font<select id="family"><option value="alder">Alder Pixel</option><option value="wayfarer">Wayfarer Bold</option></select></label>
-      <label>Size<select id="size"><option value="16">16 px · 1×</option><option value="32" selected>32 px · 2×</option><option value="48">48 px · 3×</option><option value="64">64 px · 4×</option></select></label>
+      <label>Font<select id="family"><option value="alder">Alder Pixel</option><option value="wayfarer">Wayfarer Bold</option><option value="crown">Crownfall Display</option><option value="crit">Critstrike Numbers</option></select></label>
+      <label>Size<select id="size"><option value="16">16 px</option><option value="32" selected>32 px</option><option value="48">48 px</option><option value="64">64 px</option></select></label>
       <label>Line height<select id="line"><option value="compact">Compact</option><option value="normal" selected>Normal</option><option value="loose">Loose</option></select></label>
       <label>Colors<select id="palette"><option value="night">Gold on forest</option><option value="paper">Ink on parchment</option><option value="ice">Mint on slate</option><option value="mono">White on charcoal</option></select></label>
       <button type="button" id="reset">Reset sample</button>
     </div>
-    <div id="sample" data-family="alder" data-size="32" data-line="normal" data-palette="night">Welcome, traveler.<br>♥ 72/100  ★ Level 09  €42</div>
+    <div id="sample" data-family="alder" data-size="32" data-line="normal" data-palette="night">Welcome, traveler.<br>HP 72/100  ·  Level 09  ·  42 GP</div>
     <p id="font-status" role="status">Loading Alder Pixel…</p>
-    <p class="note">Font coverage includes printable ASCII, common precomposed Latin letters, currency and RPG symbols. Other characters use a system fallback.</p>
+    <p class="note">All four include printable ASCII, × and ·. Alder and Wayfarer include extra Latin letters and RPG symbols. Other characters use a system fallback.</p>
   </section>
 </main>
 </body>

@@ -1,0 +1,66 @@
+SMALL HOURS    /    GAME FONT QUICKSTART    /    2.0.0
+
+GODOT 4.6 / 4.7
+Import godot/project.godot into the project manager. Open the project and
+press F5. Click a family, choose 1x, 2x or 3x and type a sample. Your line
+stays on screen as you switch. Clear it to restore the built-in examples.
+For export include faces.json in the non-resource file filter.
+
+Copy godot/fonts and godot/presets to res://fonts and res://presets in a
+new project to keep preset references intact. Assign a .tres to a Label's
+Label Settings. When merging into an existing project, avoid overwriting
+files and relink the font if you move it. For pixel TTFs turn antialiasing,
+hinting and subpixel positioning off, set oversampling to 1 and reimport.
+For bitmaps copy the .fnt and matching .png together and choose the .fnt
+as a Label font. Keep nearest sampling and the size in the file.
+Outlined sheets have baked-in color, so leave the label tint white.
+
+UNITY / TEXTMESHPRO
+1. Import TMP Essential Resources if prompted. Drag one family TTF into
+   Assets/Fonts. Select it and use Create > TextMeshPro > Font Asset, or
+   choose it as Source Font File in the TMP Font Asset Creator.
+2. For a static atlas, choose Custom Characters and paste the family's
+   characters from fonts-manifest.json. Include the multiplication sign.
+   Generate the atlas, review missing glyphs, save, then assign the asset
+   to a TextMeshProUGUI text component. Check a build on your target.
+3. Use SDF for scalable display text. For pixel UI try raster rendering,
+   point filtering, whole-pixel positions and integer canvas scaling.
+   TMP creates its own font asset. A .fnt requires a BMFont adapter or a
+   custom renderer. No Unity package or pre-generated TMP asset is bundled.
+
+RPG MAKER MZ / MV
+Copy the TTF into the project fonts directory. In MZ set Main Font Filename
+in Database > System 2, keep a fallback, then playtest an event containing
+Show Text. Set Number Font Filename separately for damage or stat displays
+where supported. In MV back up fonts/gamefont.css and point the GameFont
+@font-face src at the TTF in the same folder. Plugins can override fonts.
+Check line wrapping and package the chosen file with your game.
+
+WEB / CANVAS
+Copy the desired WOFF2 next to the stylesheet and adapt this example.
+
+@font-face {
+  font-family: "Crownfall Display";
+  src: url("./crownfall-display.woff2") format("woff2");
+  font-display: swap;
+}
+h1 { font: 64px/1.3 "Crownfall Display", serif; }
+
+Wait for document.fonts.ready before drawing to a canvas. Set a fallback
+for unsupported scripts and test each localized string.
+
+ANGELCODE TEXT / PHASER / GAMEMAKER / DEFOLD
+Keep matching PNG and FNT files together. Use a text BMFont importer, or
+convert the metadata if your loader expects XML or JSON. For Phaser use
+a supported bitmapFont data format. In GameMaker, create a Font resource
+from TTF or parse the text records for draw_sprite_part. For Defold use
+the .fnt and matching texture with a compatible bitmap font material.
+A renderer that reads only alpha will discard the baked edge color.
+Use RGBA sampling for that style.
+
+Each char id is a Unicode code point. Draw x,y,width,height from the PNG
+at penX + xoffset, lineTop + yoffset. Advance penX by xadvance even for
+space. On newline reset penX and add lineHeight to lineTop. base is the
+distance to the baseline. Plain sheets have white ink. Outlined versions
+include extra space for the stroke and drop shadow. Use their own metrics.
+Disable mipmaps and use nearest filtering for integer pixel scaling.
